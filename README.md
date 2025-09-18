@@ -104,7 +104,7 @@ It leverages key HR metrics and visualizations to uncover patterns and insights 
 ---
 
 ## 📊 Dashboard Preview
-*[hr attrition analysis db(Add screenshot of your Power BI dashboard here)*  
+*[hr attrition analysis db](https://github.com/YUVASHREE05/HR-attrition-analysis/blob/main/Screenshot%202025-09-18%20184413.png)*  
 
 ---
 
@@ -116,4 +116,4 @@ It leverages key HR metrics and visualizations to uncover patterns and insights 
 
 ---
 
-## 📁 Repository Structure
+
